@@ -1,0 +1,5 @@
+train: /home/napo/potholes_detection/train/images
+val: /home/napo/potholes_detection/valid/images
+
+nc: 1
+names: ["pothole"]
